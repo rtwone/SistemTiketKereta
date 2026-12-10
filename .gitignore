@@ -1,6 +1,8 @@
 /build/
 /dist/
 /.vscode/
+/.antigravity/
+/.github/
 /nbproject/private/
 /data/backup-*.json
 *.class
